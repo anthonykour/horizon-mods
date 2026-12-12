@@ -12,9 +12,9 @@ categories = ["utility"]
 tags = ["night-vision", "visibility"]
 
 [[versions]]
-version = "1.0.0"
+version = "1.0.1"
 published = "2026-12-12"
 game = "26.3"
 file = "nismos_night_vision.hmod"
-sha256 = "2f50d9566a5ba6250448ed340d9398f9c0eb269b5ced68f39859c70faffee5f9"
-changelog = "Initial public release. Built for Horizon Nightly 2026-12-06 (11cd443)."
+sha256 = "ed230fa56d79a8fd582ce459e1c41e126d30063b79479e8225808d22106b22c0"
+changelog = "Includes the SDK notices and GPL v3 and LGPL v3 texts."
