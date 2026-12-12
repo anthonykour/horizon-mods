@@ -1,0 +1,20 @@
+id = "nismos_better_double_doors"
+kind = "mod"
+name = "Nismo's Better Double Doors"
+summary = "Click either wooden door to operate a matching pair, or sneak-click to use just one."
+description = "Place two matching vanilla wooden doors side by side with the same facing and opposite hinges. Powered doors, copper doors and iron doors are excluded. The partner changes only after the first door changes.\n\nMultiplayer warning: Pairing is automatic on hosts running the mod. Sneak to operate one door. A partner door can change without a separate claim or lock check. Test protections before multiplayer use. Check server rules first. Features may be disallowed or trigger anti-cheat. Dedicated servers are unverified."
+authors = ["Nismo6921"]
+owners = ["anthonykour"]
+owner_ids = [28590639]
+license = "CC-BY-NC-SA-4.0"
+source = "https://github.com/anthonykour/nismos-better-double-doors"
+categories = ["utility"]
+tags = ["doors", "building"]
+
+[[versions]]
+version = "1.0.0"
+published = "2026-12-12"
+game = "26.3"
+file = "nismos_better_double_doors.hmod"
+sha256 = "d7400b9fec9bfc6fe4b61f0d6c69b6a10d418c9a1eba640531c415c6111707d4"
+changelog = "Initial public release. Built for Horizon Nightly 2026-12-06 (11cd443)."
