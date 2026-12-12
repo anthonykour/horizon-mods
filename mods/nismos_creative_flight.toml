@@ -12,9 +12,9 @@ categories = ["utility"]
 tags = ["flight", "survival"]
 
 [[versions]]
-version = "1.0.1"
+version = "1.0.2"
 published = "2026-12-12"
 game = "26.3"
 file = "nismos_creative_flight.hmod"
-sha256 = "b409a7596114f527a91cb710a9972c4654a1e318afa5774aee3b54ffa967f025"
-changelog = "Restores flight and protected descent on rejoin. Built for Horizon Nightly 2026-12-06 (11cd443)."
+sha256 = "3d77947f53e0dbc48572dad5edede85feea3a39b9e6344bc3a1671aa998e1ad4"
+changelog = "Includes the SDK notices and GPL v3 and LGPL v3 texts."
