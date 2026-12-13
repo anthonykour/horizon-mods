@@ -11,6 +11,8 @@ source = "https://github.com/anthonykour/nismos-night-vision"
 categories = ["utility"]
 tags = ["night-vision", "visibility"]
 
+icon = "icons/nismos_night_vision.png"
+
 [[versions]]
 version = "1.0.1"
 published = "2026-12-12"
