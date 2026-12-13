@@ -11,6 +11,8 @@ source = "https://github.com/anthonykour/nismos-better-double-doors"
 categories = ["utility"]
 tags = ["doors", "building"]
 
+icon = "icons/nismos_better_double_doors.png"
+
 [[versions]]
 version = "1.0.1"
 published = "2026-12-12"
