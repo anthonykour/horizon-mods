@@ -11,6 +11,8 @@ source = "https://github.com/anthonykour/nismos-creative-flight"
 categories = ["utility"]
 tags = ["flight", "survival"]
 
+icon = "icons/nismos_creative_flight.png"
+
 [[versions]]
 version = "1.0.2"
 published = "2026-12-12"
